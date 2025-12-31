@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+.botao-incrementar {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease; /* Transição suave */
+}
+
+/* Efeito Hover - Bônus de UX */
+.botao-incrementar:hover {
+  background-color: #535bf2;
+  transform: scale(1.05); /* Leve aumento ao passar o mouse */
+}
